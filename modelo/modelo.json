@@ -1,14 +1,14 @@
 {
-    "fmedACFeme": 195.52753184218705,
-    "desvAcFeme": 29.986038638152408,
-    "fmedPCFeme": 199.3466774956258,
-    "desvPCFeme": 33.52282882942847,
-    "nFemeAC": 3,
-    "nFemePC": 3,
-    "fmedACMasc": 119.47438470937337,
-    "desvAcMasc": 11.386149415255716,
-    "fmedPCMasc": 124.66994189114018,
-    "desvPCMasc": 3.157843428238202,
-    "nMascAC": 2,
-    "nMascPC": 2
+    "fmedACFeme": 200.5752539252041,
+    "desvAcFeme": 46.142171846419195,
+    "fmedPCFeme": 208.19371104917082,
+    "desvPCFeme": 43.45391351353653,
+    "nFemeAC": 5,
+    "nFemePC": 5,
+    "fmedACMasc": 136.61686424487246,
+    "desvAcMasc": 12.86639798704035,
+    "fmedPCMasc": 171.31930003812045,
+    "desvPCMasc": 51.80980960526809,
+    "nMascAC": 9,
+    "nMascPC": 9
 }
